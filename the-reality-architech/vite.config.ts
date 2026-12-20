@@ -9,6 +9,7 @@ export default defineConfig(({ mode }) => {
       server: {
         port: 3000,
         host: '0.0.0.0',
+        allowedHosts: ['sb-49uql2cn0sbo.vercel.run'],
       },
       plugins: [react(), tailwindcss()],
       define: {
