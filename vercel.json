@@ -1,0 +1,6 @@
+{
+  "framework": "vite",
+  "installCommand": "npm install --prefix the-reality-architech",
+  "buildCommand": "npm run build --prefix the-reality-architech",
+  "outputDirectory": "the-reality-architech/dist"
+}
